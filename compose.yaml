@@ -1,0 +1,8 @@
+services:
+  worker-html:
+    build: .
+    volumes:
+      - ./data:/app/data
+    environment:
+      - SOURCE=newsnet_fr
+    restart: "no"

@@ -1,0 +1,21 @@
+{
+  "url": "http://newsnet.fr/societe/",
+  "title": "newsnet.fr",
+  "fetched_at": "2026-05-07T14:40:34.943262+00:00",
+  "source": "newsnet_fr",
+  "category": "societe",
+  "lang": "fr",
+  "status_code": 200,
+  "articles": [
+    {
+      "title": "alterinfo.net",
+      "url": "http://www.alterinfo.net/LA-TUNISIE-20-ANS-APRES-LE-COUP-D-ETAT-DE-BEN-ALI-UN-BILAN-A-NUANCER,-MAIS-LE-REGIME-A-TRAUMATISE-LA-SOCIETE-AHMED-MANAI_a13229.html",
+      "summary": ""
+    }
+  ],
+  "content": "### alterinfo.net\nhttp://www.alterinfo.net/LA-TUNISIE-20-ANS-APRES-LE-COUP-D-ETAT-DE-BEN-ALI-UN-BILAN-A-NUANCER,-MAIS-LE-REGIME-A-TRAUMATISE-LA-SOCIETE-AHMED-MANAI_a13229.html",
+  "links": [
+    "http://www.alterinfo.net/LA-TUNISIE-20-ANS-APRES-LE-COUP-D-ETAT-DE-BEN-ALI-UN-BILAN-A-NUANCER,-MAIS-LE-REGIME-A-TRAUMATISE-LA-SOCIETE-AHMED-MANAI_a13229.html"
+  ],
+  "word_count": 3
+}
